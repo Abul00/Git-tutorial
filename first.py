@@ -4,3 +4,6 @@ answer="paris"
 print(answer)
 
 print(f"the answer is {answer}")
+
+a="the weather is sunny and the temperature is 20 degrees"
+print(a)
